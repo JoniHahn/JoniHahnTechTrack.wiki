@@ -1,1 +1,1 @@
-week2
+We zijn verder gegaan met de stof van de vorige week en moesten een definitief idee hebben waar we onze visualisaie over gingen doen. 
