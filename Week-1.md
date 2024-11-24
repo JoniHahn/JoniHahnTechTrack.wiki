@@ -1,1 +1,3 @@
-Welcome to the JoniHahnTechTrack wiki!
+De eerste week begon met wat we precies gingen doen met de tech track, wat we zouden leren en beginnen. Zo gaan we de komende weken een grafiek maken met code met een eigen onderwerp en eigen gekozen dataset.
+<br/> Voor de mensen die het nodig vonden waar ik er ook een van stonden er kleine opdrachtjes klaar om je javascript bij te spijkeren. Voor de rest stonden er ook opdrachten klaar om met nieuwe stof te oefenen. Deze stof ging vooral over de scope, map(), filter(), reduce(), maar ook over de return en pure and impure functions. 
+<br/> Als laatst hebben we ook al gekeken welk onderwerp je wilde kiezen voor je visualisatie en welke dataset je wilde gaan gebruiken deze moest wel dynamisch zijn.
