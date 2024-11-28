@@ -1,2 +1,16 @@
-Week 6 voor mij begon heel goed ik was best ver met het project maar toen is de tide omgeslagen. Zoals al vermeld kan ik bepaalde endpoints niet meer op vragen dus moest ik mijn hele project omgooien (hier meer over vinden in de design rationale). Het is mij door de nieuwe visualisatie wel gelukt om vercel aan de praat te krijgen. Dus ik ben er van overtuigd dat er een stukje code was dat het misschien toch niet hellemaal deden.
-<p>Ik heb ook geprobeerd om mijn secret id's in een env bestand te zetten dat lukt nog niet hellemaal ik heb het zelf geprobeerd filmpje opgezocht zoals deze:https://www.youtube.com/watch?v=ai8PJgxF9Lw. Waardoor ik eigenlijk kwam bij deze site https://svelte.dev/docs/kit/$env-dynamic-private, maar dit lukt ook niet het probleem is dat ik de api token niet meer kan krijgen dus dat het mis gaat in het stukje .env bestand. Ik heb nog even ook samen met Ali gezeten en nog probeerd om te kijken wat ik niet zag, maar eigenlijk samen met hem precies dezelfde stappen ondernomen en ik denk dat het over zetten van die client id dat daar gewoon net iets niet goed gaat. Dus als eenmaal de beoordeling voorbij is ga ik mijn app verwijderen bij de spotify api zodat niemand mijn codes kan gebruiken en wil ik eenmaal een keer op nieuw beginnen aan de project of ik moet er een keertje bij maak een nieuwe app aan en vul ik die in bij de aangewezen plekken.
+De laatste week begon voor mij erg goed. Ik was al best ver met mijn project en voelde me positief over de voortgang. Maar toen sloeg de situatie om. Zoals ik eerder heb vermeld, kon ik ineens bepaalde endpoints niet meer opvragen. Hierdoor moest ik mijn hele project omgooien. Meer over deze beslissing kun je lezen in mijn design rationale.
+
+<p>Gelukkig is het me, ondanks de tegenslag, wel gelukt om Vercel goed werkend te krijgen. Dit was een opluchting, omdat ik ervan overtuigd ben dat er eerder misschien een stukje code was dat niet helemaal goed functioneerde.
+
+<p>Daarnaast heb ik geprobeerd mijn secret keys in een .env-bestand te zetten, maar dat ging niet helemaal zoals gepland. Ik heb dit zelf geprobeerd en ook filmpjes opgezocht, zoals deze:
+https://www.youtube.com/watch?v=ai8PJgxF9Lw
+
+<p>Dit leidde me uiteindelijk naar de officiële documentatie:
+https://svelte.dev/docs/kit/$env-dynamic-private
+
+<p>Toch kreeg ik het niet werkend. Het probleem zat erin dat ik geen geldige API-token meer kon ophalen, waardoor het misging bij het .env-bestand. Ik heb nog samen met Ali gekeken waar het fout ging. Samen doorliepen we exact dezelfde stappen, maar het lukte alsnog niet. Ik vermoed dat er iets misgaat bij het overzetten van de client ID.
+
+<p>Om alles veilig af te ronden, ga ik na de beoordeling mijn app verwijderen uit de Spotify API, zodat niemand mijn keys kan gebruiken. Als ik ooit opnieuw aan dit project werk, maak ik een nieuwe app aan en vul ik die gegevens dan in de juiste plekken in. Misschien ga ik dit project in de toekomst wel helemaal opnieuw proberen, want ondanks de frustraties blijf ik gemotiveerd om het uiteindelijk goed te laten werken.
+<hr>
+Het was een hectische laatste week, maar een leerzame afsluiting van dit project. 🚀
+
