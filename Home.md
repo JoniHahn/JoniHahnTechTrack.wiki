@@ -1,1 +1,1 @@
-Welcome to the JoniHahnTechTrack wiki!
+Hi voor iedereen die dit leest ik volgende paar pagina's kun je zien hoe mijn uiteindelijke 6 weken lang tech track project is geindigd en welke stappen ik daar voor heb ondernomen.
