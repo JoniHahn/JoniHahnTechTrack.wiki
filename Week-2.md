@@ -1,10 +1,31 @@
-Aan het einde van de vorige week hebben we al een beetje kunnen nadenken over wat we precies wilden visualiseren.
-<br> Eerst wilde ik iets over boeken gaan doen maar het vragen naar de api was betaald en dat risico wilde ik niet nemen, daarna wilde ik iets met muziek gaan doen en dan vooral Taylor Swift. Heb een dataset op Keggle gevonden. <br> Mijn onderzoeksvraag was dan uiteindelijk om op welke nummers het je het beste kan dansen. Je krijg hier namelijk cijfers voor voor dancebility en energy en nog veel meer.
-<br><strong>Dit zou de datazet zijn</strong>
+<strong>Week 2: Het kiezen van een onderwerp en kennismaken met nieuwe tools
+
+<p>Aan het einde van vorige week hadden we al nagedacht over wat we wilden visualiseren. Mijn eerste idee was om iets met boeken te doen, maar het gebruik van een API hiervoor bleek betaald te zijn. Dat risico wilde ik liever niet nemen. Daarna kwam ik op het idee om iets met muziek te doen, en vooral met Taylor Swift. Ik vond een interessante dataset op Kaggle:
+
+<strong>De dataset:
 <br>https://www.kaggle.com/datasets/jarredpriester/taylor-swift-spotify-dataset/data
-<br><strong>Visual idee</strong>
-<br>https://xd.adobe.com/view/33229a5e-14c5-44a0-b096-14bddfc4a3ed-6671/
-<p>De rest van de week hebben uitleg gekregen wat een framework, d3 en libraries en dit hebben we ook geïnstalleerd en dus een beetje mee geoefend omdat niet iedereen nog met svelte of überhaupt een framework heeft gewerkt. Na een beetje oefenen en te proberen en wat te vragen nou hoe en wat heb ik het wel onder de knee gekregen en zie ik het nut ervan om het te gebruiken.
+
+Mijn onderzoeksvraag werd uiteindelijk: “Op welke nummers van Taylor Swift kun je het beste dansen?” De dataset bevatte namelijk allerlei cijfers, zoals danceability, energy, en nog veel meer.
+
+<strong>Mijn visualisatie-idee:
+Ik had een visueel concept in mijn hoofd en werkte dit uit. Hier is een link naar mijn eerste schets:
+https://xd.adobe.com/view/33229a5e-14c5-44a0-b096-14bddfc4a3ed-6671/
+
+<p>De rest van de week stond in het teken van uitleg over frameworks, D3, en libraries. We hebben deze tools geïnstalleerd en er meteen wat mee geoefend. Niet iedereen had eerder met een framework gewerkt, en dat gold ook voor mij. Vooral Svelte was nieuw terrein. Na wat proberen, oefenen, en vragen stellen, kreeg ik er gelukkig steeds meer grip op. Nu zie ik ook echt het nut in van frameworks, vooral bij het bouwen van dynamische visualisaties.
+<hr>
+Al met al was dit een week waarin ik mijn project concreter maakte en nieuwe skills leerde die me verder gaan helpen! 😊
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
