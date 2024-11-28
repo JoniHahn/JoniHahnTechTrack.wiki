@@ -8,9 +8,10 @@ https://www.youtube.com/watch?v=ai8PJgxF9Lw
 <p>Dit leidde me uiteindelijk naar de officiële documentatie:
 https://svelte.dev/docs/kit/$env-dynamic-private
 
-<p>Toch kreeg ik het niet werkend. Het probleem zat erin dat ik geen geldige API-token meer kon ophalen, waardoor het misging bij het .env-bestand. Ik heb nog samen met Ali gekeken waar het fout ging. Samen doorliepen we exact dezelfde stappen, maar het lukte alsnog niet. Ik vermoed dat er iets misgaat bij het overzetten van de client ID.
+<p>Toch kreeg ik het niet werkend. Het probleem zat erin dat ik geen geldige API-token meer kon ophalen, waardoor het misging bij het .env-bestand. Ik heb nog samen met Ali gekeken waar het fout ging. Het is uiteindelijk nog gelukt heb de oude api app verwijderd toen even nog even gekeken omdat het ook niet hellemaal ging met vercel. Bleek het dat je nog apart je client secret enzo apart er in moet zetten.
 
-<p>Om alles veilig af te ronden, ga ik na de beoordeling mijn app verwijderen uit de Spotify API, zodat niemand mijn keys kan gebruiken. Als ik ooit opnieuw aan dit project werk, maak ik een nieuwe app aan en vul ik die gegevens dan in de juiste plekken in. Misschien ga ik dit project in de toekomst wel helemaal opnieuw proberen, want ondanks de frustraties blijf ik gemotiveerd om het uiteindelijk goed te laten werken.
+<p>Er is uiteindelijk iets komen te staan wat misschien anders is dan verwacht. 
+
 <hr>
 Het was een hectische laatste week, maar een leerzame afsluiting van dit project. 🚀
 
