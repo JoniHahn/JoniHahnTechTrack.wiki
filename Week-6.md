@@ -12,6 +12,6 @@ https://svelte.dev/docs/kit/$env-dynamic-private
 
 <p>Er is uiteindelijk iets komen te staan wat misschien anders is dan verwacht. 
 
-<hr>
+</hr>
 Het was een hectische laatste week, maar een leerzame afsluiting van dit project. 🚀
 
