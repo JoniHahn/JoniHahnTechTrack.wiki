@@ -5,8 +5,9 @@ In mijn design rationale wil ik het hebben over dat ik mijn hele plan heb moeten
 <br> Dus ik heb snel wat we anders moeten verzinnen en mijn doen was om te laten zien dat ik stof begrijp van het fetchen en d3 om zo nog steeds een visualisatie te maken. In en apart mapje ook de oude code mee te sturen en ook screenshots die ik nog heb kunnen maken voor dat het gebeurde.
 <h3>Screenshots van het vorige design</h3>
 <img width="772" alt="Schermafbeelding 2024-11-15 om 11 22 54 AM" src="https://github.com/user-attachments/assets/56d107cb-0354-410f-8158-7f6c92ef5321">
-<img width="772" alt="Schermafbeelding 2024-11-15 om 11 22 54 AM" src="https://github.com/user-attachments/assets/56d107cb-0354-410f-8158-7f6c92ef5321">
+<img width="1440" alt="Schermafbeelding 2024-11-22 om 2 20 03 PM" src="https://github.com/user-attachments/assets/7d71496d-2895-4254-84b4-eb03a73d0c6d">
 
 <p>Mijn uiteindelijk project is informatie gezien hellemaal niet boeiend ik heb gekeken welke endpoints ik nog kon gebruiken en heb dan zo gekeken naar bijvoorbeeld de release date en het aantal tracks op de albums. De reden waarom ik niet ben overgestapt naar persoonlijke data fetchen is zodat ik als eerste niet hetzelfde heb al Binc, maar ook omdat ik de api token en dat soort dingen stonden klaar dat kon ik zou gebruiken en anders moest ik weer iets met inloggen en mijn doel zoals eerder beschreven was dat ik wel iets kon laten zien.
 
 <p>als ik dan ook uiteindelijk meer tijd had gehad had ik het iets meer design toegevoegd heb vooral naar de code gekeken en nog geprobeerd om feedback te kunnen verwerken. 
+<br>Ik wil ook nog heel graag vermelden dat de oude code heb ik niks meer aan veranderd heb het gelaten zoals het is. Het zal dan ook niet de beste code zijn omdat ik nog van plan was om het te verbeteren maar daar dus geen tijd meer voor heb gehad en ook niet echt zin meer had ik kan niet eens meer checken of het gewerkt want je ziet toch niks.
