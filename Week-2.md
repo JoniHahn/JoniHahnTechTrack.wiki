@@ -7,7 +7,7 @@
 
 Mijn onderzoeksvraag werd uiteindelijk: “Op welke nummers van Taylor Swift kun je het beste dansen?” De dataset bevatte namelijk allerlei cijfers, zoals danceability, energy, en nog veel meer.
 
-<strong>Mijn visualisatie-idee:
+<strong>Mijn visualisatie-idee:</strong>
 Ik had een visueel concept in mijn hoofd en werkte dit uit. Hier is een link naar mijn eerste schets:
 https://xd.adobe.com/view/33229a5e-14c5-44a0-b096-14bddfc4a3ed-6671/
 
