@@ -1,4 +1,4 @@
-<strong>Week 2: Het kiezen van een onderwerp en kennismaken met nieuwe tools
+<# strong>Week 2: Het kiezen van een onderwerp en kennismaken met nieuwe tools
 
 <p>Aan het einde van vorige week hadden we al nagedacht over wat we wilden visualiseren. Mijn eerste idee was om iets met boeken te doen, maar het gebruik van een API hiervoor bleek betaald te zijn. Dat risico wilde ik liever niet nemen. Daarna kwam ik op het idee om iets met muziek te doen, en vooral met Taylor Swift. Ik vond een interessante dataset op Kaggle:
 
