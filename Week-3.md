@@ -1,1 +1,1 @@
-week3 
+Deze week heb ik nog niet echt aan mijn eigen project gezeten maar vooral de kleine opdrachtjes in codepen van d3 te oefenen. 
