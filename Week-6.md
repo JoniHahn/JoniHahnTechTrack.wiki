@@ -1,6 +1,6 @@
 De laatste week begon voor mij erg goed. Ik was al best ver met mijn project en voelde me positief over de voortgang. Maar toen sloeg de situatie om. Zoals ik eerder heb vermeld, kon ik ineens bepaalde endpoints niet meer opvragen. Hierdoor moest ik mijn hele project omgooien. Meer over deze beslissing kun je lezen in mijn design rationale.
 
-<p>Gelukkig is het me, ondanks de tegenslag, wel gelukt om Vercel goed werkend te krijgen. Dit was een opluchting, omdat ik ervan overtuigd ben dat er eerder misschien een stukje code was dat niet helemaal goed functioneerde.
+<p>Gelukkig is het me, ondanks de tegenslag, wel gelukt om Vercel goed werkend te krijgen. Dit was een opluchting, omdat ik ervan overtuigd ben dat er eerder misschien een stukje code was dat niet helemaal goed functioneerde. Ik heb de nieuwe grafiek ook weer van d3 gehaald en zo geschreven dat het op mijn data paste en hier ook weer de link https://observablehq.com/@d3/horizontal-bar-chart/2.
 
 <p>Daarnaast heb ik geprobeerd mijn secret keys in een .env-bestand te zetten, maar dat ging niet helemaal zoals gepland. Ik heb dit zelf geprobeerd en ook filmpjes opgezocht, zoals deze:
 https://www.youtube.com/watch?v=ai8PJgxF9Lw
