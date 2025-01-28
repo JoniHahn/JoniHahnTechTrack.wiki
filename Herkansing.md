@@ -31,6 +31,4 @@ Ik heb een link toegevoegd die ik van de website heb gekregen met een API-sleute
 
 <img width="682" alt="Schermafbeelding 2025-01-28 om 12:27:44 PM" src="https://github.com/user-attachments/assets/88ced167-ecca-442f-a8d3-965b3f571209" /> <script src="https://code.responsivevoice.org/responsivevoice.js?key=?"></script>
 De API-sleutel is hier weggelaten zodat anderen er geen misbruik van kunnen maken. Ik denk ook dat ik de website van de app zal verwijderen nadat ik mijn eindpresentatie heb gehad.
-Het enige wat ik nog wil proberen is om de sleutel in het .env bestand te plaatsen. Dit is uiteindelijk niet gelukt, wat ook een reden is om de website van de applicatie af te halen.
 
-Tip: Zet je geluid uit na het testen van de spraak.
