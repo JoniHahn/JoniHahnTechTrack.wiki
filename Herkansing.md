@@ -25,7 +25,7 @@ Vervolgens heb ik gekeken naar verschillende tekst-naar-spraak functies die je k
 <li>ResponsiveVoice< Voordelen van responsiveVoice zijn dat het eenvoudig is en dat het meerdere talen ondersteunt en wertk zowel goed op desktop en mobiel nadeel is dat de gratis versie beperkingen heeft. https://responsivevoice.org//li>
 <li>Google Cloud TTS Voordelen van Google CLoud TTS is dat het goede kwaliteit heeft nadeel ervan is dat het betaald is en de gratis versie limiten heeft in het gebruik. https://cloud.google.com/text-to-speech</li>
 </ul>
-###Uitwerken
+### Uitwerken
 Ik ga proberen om ResponsiveVoice toe te passen op mijn applicatie.
 Ik heb een link toegevoegd die ik van de website heb gekregen met een API-sleutel, en deze heb ik in de app.html gezet. Daarnaast heb ik enkele aanpassingen gedaan in de bar chart. Nu, wanneer je over de grafiek hovert, hoor je een stem die vertelt wat er staat en wat de populariteit is.
 
