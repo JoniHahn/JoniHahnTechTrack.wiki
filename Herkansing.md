@@ -1,18 +1,14 @@
 # Herkansing
-Op deze pagina vind je alle informatie over de aanpassingen die ik heb gedaan voor mijn herkansing, evenals de redenen waarom ik deze keuzes heb gemaakt.
+Op deze pagina vind je alle informatie over de aanpassingen die ik heb gedaan voor mijn herkansing, en de redenen waarom ik deze keuzes heb gemaakt.
 
 ## Aanpassingen
-Natuurlijk! Hier is de grammaticaal verbeterde versie van je tekst:
-
 Voor mijn herkansing heb ik enkele kleine aanpassingen gemaakt. Ik gebruik nog steeds een staafdiagram, maar in plaats van een artiest te kiezen en vervolgens alle albums en het aantal tracks weer te geven, heb ik de populariteit van een artiest gevisualiseerd.
-
 Ik vond het wel grappig, want ik had eerder in dit project de populariteit opgehaald, maar toen kreeg ik altijd het nummer 0, dus dat vond ik wel toevallig.
 
 Mijn nieuwe onderzoeksvraag is "Hoe populair is een artiest?"
-Ik heb dit gevisualiseerd in een horizontaal staafdiagram, maar in plaats van een echte staaf, heb ik sterren gebruikt omdat dit goed past bij het idee van populariteit, bijvoorbeeld zoals de Walk of Fame in Hollywood. De reden waarom ik uiteindelijk toch voor populariteit heb gekozen, is omdat ik denk dat dit interessanter is dan het tonen van welke albums een artiest heeft en hoeveel nummers daarop staan. Dat zou je immers eenvoudig via het internet kunnen vinden, maar de populariteit van een artiest is iets waar je misschien wel door verrast kunt worden.
+Ik heb dit gevisualiseerd in een horizontaal staafdiagram, maar in plaats van een echte staaf, heb ik sterren gebruikt omdat dit goed past bij het idee van populariteit, bijvoorbeeld zoals de Walk of Fame in Hollywood. De reden waarom ik uiteindelijk toch voor populariteit heb gekozen, is omdat ik denk dat dit interessanter is dan het tonen van welke albums een artiest heeft en hoeveel nummers daarop staan. Dat zou je immers eenvoudig via het internet kunnen vinden, maar de populariteit van een artiest is iets waar je misschien wel door verrast kunt worden. De sterren zijn zo weergegeven dat de aantal sterren ook correct is aan het nummer en ook past op de x-as.
 
-Wat uit de feedback bleek, is dat de artiesten hardcoded waren. Nu heb ik het zo aangepast dat je alle artiesten kunt zoeken. Je krijgt dan in totaal 10 artiesten te zien, waarbij de naam overeenkomt of iets gerelateerd is aan de zoekterm.
-
+Wat uit de feedback bleek, is dat de artiesten hardcoded waren. Nu heb ik het zo aangepast dat je alle artiesten kunt zoeken. Je krijgt dan in totaal 10 artiesten te zien.
 Daarnaast heb ik het ontwerp wat verbeterd door kleuren te gebruiken uit het kleurenpalet van Spotify [link naar palet](https://x.com/ColorHex/status/1496359057778696192/photo/1), waardoor ik uiteindelijk de volgende uitkomst heb bereikt.
 <img width="1385" alt="Schermafbeelding 2025-01-28 om 11 06 31 AM" src="https://github.com/user-attachments/assets/1280aa59-9448-47aa-abe1-6246537aae71" />
 
